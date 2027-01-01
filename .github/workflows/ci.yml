@@ -43,7 +43,7 @@ jobs:
           pip install -U -e .[develop,tinydb]
           pip install -U coveralls
       - name: Run style-checks
-        uses: j178/prek-action@v3.1.2
+        uses: j178/prek-action@v3.1.3
       - name: Run test suite
         run: |
           coverage erase
