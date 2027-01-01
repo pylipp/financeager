@@ -49,12 +49,12 @@ classifiers = [
 ]
 [project.optional-dependencies]
 develop = [
-  "black==26.10.1",
-  "coverage==7.17.5",
+  "black==26.12.0",
+  "coverage==7.18.1",
   'flake8==7.5.0',
   "flake8-pyproject==1.2.4",
   'isort==9.0.2',
-  'prek==0.5.12',
+  'prek==0.6.2',
 ]
 packaging = [
   "build",
